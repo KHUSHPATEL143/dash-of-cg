@@ -1,0 +1,183 @@
+body {
+    background: linear-gradient(168deg, #0F272B 19%, #202B46 76%, #1B294D 94%);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 2%; /* Smaller header padding */
+    background: linear-gradient(112deg, rgba(15, 39, 43, 0.27) 0%, rgba(15, 39, 43, 0.06) 100%);
+    margin-bottom: 10px;
+}
+
+.logo {
+    font-family: 'Itim', cursive;
+    font-size: 32px; /* Smaller logo font size */
+}
+
+.profile-icon {
+    width: 40px; /* Smaller profile icon */
+    height: 40px;
+    background: #1E4E56;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px; /* Smaller profile icon font size */
+    font-family: 'Itim', cursive;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(112deg, rgba(29.54, 77.89, 85.95, 0.18) 0%, rgba(12.80, 58.28, 65.86, 0.27) 100%);
+    padding: 5px 0; /* Smaller nav padding */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px; /* Smaller nav link font size */
+    font-family: 'Itim', cursive;
+    padding: 6px 12px; /* Smaller nav link padding */
+    margin: 0 5px; /* Smaller nav link margin */
+    border-radius: 10px;
+    background: #0F272B;
+    outline: 1px solid #193E44;
+    transition: all 0.3s ease;
+}
+
+nav a.active, nav a:hover {
+    background: #193E44;
+    transform: scale(1.05);
+}
+
+main {
+    padding: 20px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.welcome {
+    grid-column: 1 / -1;
+    background: rgba(28, 59, 81, 0.14);
+    border-radius: 17px;
+    padding: 20px;
+    border: 1px solid rgba(29, 77, 85, 0.22);
+}
+
+.summary-cards {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(28, 59, 81, 0.14);
+    border-radius: 17px;
+    padding: 20px;
+    border: 1px solid rgba(29, 77, 85, 0.22);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* Other page styles */
+.attendance-page, .test-page, .assignment-page, .result-page, .overall-page {
+    padding: 20px;
+}
+
+.attendance-table, .test-cards, .assignment-list, .result-summary, .overall-summary {
+    background: rgba(28, 59, 81, 0.14);
+    border-radius: 17px;
+    padding: 20px;
+    border: 1px solid rgba(29, 77, 85, 0.22);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid rgba(29, 77, 85, 0.22);
+}
+
+th {
+    font-weight: 600;
+}
+
+.present {
+    color: #4CAF50;
+}
+
+.absent {
+    color: #F44336;
+}
+
+.test-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.test-cards .card.completed {
+    background: rgba(20, 40, 60, 0.2);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #193E44;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background: #2c5c68;
+}
+
+.assignment-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.assignment-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(29, 77, 85, 0.22);
+}
+
+.assignment-list li:last-child {
+    border-bottom: none;
+}
+
+.assignment-list li.completed .assignment-info h3 {
+    text-decoration: line-through;
+    color: #aaa;
+}
